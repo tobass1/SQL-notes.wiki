@@ -28,12 +28,19 @@ Metin karakterlerinde her harf 1 byte'lık yer kaplar. _Varchar_'da max ifadeyi 
 **RDMS ilişkisel veri tabanı sistemi**
 
 _Primary key_ ile bağlantı kuruluyor.
+
 _int identitiy(1,1) :_ birer birer artan birden başlayan
+
 Master detay ilişki ile RDMS bağlanır.
+
 RDMS ile ekstra id belirlediğimiz tablolar oluşturursak verinin kapladığı alanı azaltabilir, sorgu performansını artırabiliriz.
+
 _Foreign key:_ Primary key'in başka tabloda ilişkilendirme için kullanılması.
+
 Relation kurduğumuz tabloda insert and update spesification kısmındaki _delete rule_'u default yani _no action_ bırakırsan silmek istediğin verinin başka bir tabloda ilişkisi olduğu olduğu için hata verir. Ama eğer delete rule kısmını _cascade_ olarak ayarlarsan bu sefer hem silmek istediğin veriyi istediğin tabloda siler hem de aynı anda ilişkisi bulunan tablodaki verileri de siler. Bu dikkat edilmediği takdirde tehlikelidir. Bu ayarı set null yaparsak silmek istediğin veriyi siler, ilişkisi olan tablodaki kısmını null yapar ama ilişkili veriler kalır. Set default seçersek de set null ile aynı olur.
+
 _Data definition language_ ile excelden hazırladığımız tabloları script kullanarak sql'e gönderebiliriz.
+
 Toplu tablo silmek istediğimizde o tablonun üstü tıklı iken view, object explorer details'e tıklayıp tamamını seçip sağ tıklayıp delete diyoruz.
  
 Tablomuza excelden yeni veri eklerken daha önceden veri eklenip silinmemiş olduğunu bilmediğimizi düşünüp "`truncate table TabloAdı`" diyoruz ve tabloyu ilk create edildiği hale getiriyoruz. SQL server management studio arayüzünde istenilen tabloyu edit yapıp sağ üst sıralardaki _SQL_ butonuna tıklayıp select kısmından sonraki top(..) kısmını silip ekleyeceğimiz kolonun adlarını bırakıyoruz.
