@@ -1,12 +1,12 @@
 Welcome to the SQL-notes wiki!
 
-oracle da pl-sql, windowsda transact-sql kullanılıruse deyip master kısmını daha önceden isim verdiğimiz etrade ile kullanıp çalıştırmaya başlıyoruz. 
-delete siliyor gibi görünüyor ama aynı id den devam ediyor truncate ise tamamen silip 1den başlatıyor tablo ilk boş haline dönüyor. 
-“insert into tabloadı (kolon,...) values (değer,...) 
-update customers set age = datediff(year, birthdate, getdate()) 
-where city in('istanbul','ankara') “
-kolonlarda karakter aralığını artırmak istediğinde tools-options-designers kısmından prevent saving changes that require table re-creation kısmının tikini kaldırıyorum. satırı yapmak için -- iki tire işareti kullan. 
-district birkaç tane olan seçeneği tek sefer gösterir mesela “select distinct city, district from customers where city='istanbul'” dediğinde istanbuldaki ilçelerin isimlerini verir tekrarlamaz.
+Oracle da pl-sql, windowsda transact-sql kullanılır. Use deyip master kısmını daha önceden isim verdiğimiz etrade ile kullanıp çalıştırmaya başlıyoruz. 
+Delete siliyor gibi görünüyor ama aynı id den devam ediyor. Truncate ise tamamen silip 1den başlatıyor tablo ilk boş haline dönüyor. 
+“`insert into tabloadı (kolon,...) values (değer,...) `
+`update customers set age = datediff(year, birthdate, getdate()) `
+`where city in('istanbul','ankara')` “
+Kolonlarda karakter aralığını artırmak istediğinde tools-options-designers kısmından prevent saving changes that require table re-creation kısmının tikini kaldırıyorum. satırı yapmak için -- iki tire işareti kullan. 
+District birkaç tane olan seçeneği tek sefer gösterir mesela “select distinct city, district from customers where city='istanbul'” dediğinde istanbuldaki ilçelerin isimlerini verir tekrarlamaz.
 Asc = küçükten büyüğe, a'dan z'ye, default ayar budur. desc=büyükten küçüğe, z'den a'ya. order by 1 dersek ilk kolon, 5 dersek beşinci kolona göre sırala olur. illa kolon adını yazmaya gerek yok.
 select top 100 dersen ilk yüzü verir 5 dersen ilk beşi verir. select top 10 percent dersen ilk yüzde onu verir.
 where'in içinde aggregate functionları kullanamazsın bu yüzden having ile yazmalısın.
