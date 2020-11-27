@@ -1,6 +1,6 @@
 Welcome to the SQL-notes wiki!
 
-Oracle da pl-sql, windowsda transact-sql kullanılır. Use deyip master kısmını daha önceden isim verdiğimiz etrade ile kullanıp çalıştırmaya başlıyoruz. 
+Oracle da ###pl-sql, windowsda transact-sql kullanılır. Use deyip master kısmını daha önceden isim verdiğimiz etrade ile kullanıp çalıştırmaya başlıyoruz. 
 Delete siliyor gibi görünüyor ama aynı id den devam ediyor. Truncate ise tamamen silip 1den başlatıyor tablo ilk boş haline dönüyor. 
 “`insert into tabloadı (kolon,...) values (değer,...) `
 `update customers set age = datediff(year, birthdate, getdate()) `
